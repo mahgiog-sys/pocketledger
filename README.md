@@ -15,7 +15,7 @@ A lightweight, privacy-first expense tracker that runs entirely in your browser.
 You need Python 3 or another static HTTP server.
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/pocketledger.git
+git clone https://github.com/mahgiog-sys/pocketledger.git
 cd pocketledger
 python3 -m http.server 8000
 ```
