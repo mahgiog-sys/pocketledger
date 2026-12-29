@@ -1,0 +1,11 @@
+{
+  "name": "pocketledger",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A lightweight, privacy-first expense tracker that works in your browser.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  }
+}

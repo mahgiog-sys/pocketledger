@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>PocketLedger — simple expense tracking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="PocketLedger home"><span class="brand-mark">₦</span> PocketLedger</a>
+      <span class="privacy">Private by design · Stored on this device</span>
+    </header>
+    <section class="intro">
+      <p class="eyebrow">YOUR MONEY, CLEARER</p>
+      <h1>Know where it<br><em>goes.</em></h1>
+      <p class="sub">A simple, no-account-needed place to keep track of everyday spending.</p>
+    </section>
+    <section class="summary" aria-label="Monthly summary">
+      <div><p class="muted">Spent this month</p><strong id="total">₦0.00</strong></div>
+      <div class="summary-side"><p class="muted">Transactions</p><strong id="count">0</strong></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">ADD AN ENTRY</p><h2>New expense</h2></div></div>
+      <form id="expense-form">
+        <label>Description<input id="description" maxlength="80" placeholder="e.g. Lunch" required></label>
+        <div class="form-row">
+          <label>Amount (₦)<input id="amount" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0.00" required></label>
+          <label>Category<select id="category"><option>Food</option><option>Transport</option><option>Bills</option><option>Shopping</option><option>Health</option><option>Entertainment</option><option>Other</option></select></label>
+        </div>
+        <label>Date<input id="date" type="date" required></label>
+        <button type="submit">Add expense <span aria-hidden="true">↗</span></button>
+        <p id="form-message" class="message" role="status"></p>
+      </form>
+    </section>
+    <section class="entries">
+      <div class="section-head"><div><p class="eyebrow">YOUR ACTIVITY</p><h2>Recent expenses</h2></div>
+        <label class="filter-label">Month <input id="month-filter" type="month"></label>
+      </div>
+      <ul id="expense-list" class="expense-list"></ul>
+      <p id="empty" class="empty">Nothing here yet. Add your first expense above.</p>
+      <button id="clear-button" class="clear-button" type="button">Clear all entries</button>
+    </section>
+    <footer>Open source · No sign-up · No data leaves your browser</footer>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
